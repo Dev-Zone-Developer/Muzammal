@@ -4,26 +4,27 @@ import Link from "next/link";
 
 export default function LandingPage() {
   return (
-    <div className="min-h-screen bg-gradient-to-b from-blue-50 via-white to-blue-100 text-gray-800">
+    <div className="min-h-screen bg-linear-to-b from-blue-50 via-white to-blue-100 text-gray-800">
       {/* Navbar */}
       <header className="flex items-center justify-between px-8 py-3 sticky top-0 bg-white/80 backdrop-blur-md shadow-sm z-50">
         <h1 className="text-2xl font-bold text-blue-700">Boys Hostel</h1>
-      
-            <ul className="hidden md:flex space-x-8 text-gray-700 font-medium">
-        <li><a href="#about" className="hover:text-blue-600 transition">About</a></li>  
-        <li><a href="#rooms" className="hover:text-blue-600 transition">Rooms</a></li> 
-         <li><a href="#facilities" className="hover:text-blue-600 transition">Facilities</a></li> 
+
+        <ul className="hidden md:flex space-x-8 text-gray-700 font-medium">
+          <li><a href="#about" className="hover:text-blue-600 transition">About</a></li>
+          <li><a href="#rooms" className="hover:text-blue-600 transition">Rooms</a></li>
+          <li><a href="#facilities" className="hover:text-blue-600 transition">Facilities</a></li>
           <li><a href="#gallery" className="hover:text-blue-600 transition">Gallery</a></li>
-         <li> <a href="#contact" className="hover:text-blue-600 transition">Contact</a></li>
-          
-</ul>
-       
-       
+          <li> <a href="#contact" className="hover:text-blue-600 transition">Contact</a></li>
+
+        </ul>
+
+
         <Link
+
           href="/admin/login"
           className="px-4 py-2 bg-[#003262] text-white rounded-lg hover:bg-blue-700 transition"
         >
-        Admin Login
+          Admin Login
         </Link>
       </header>
 
@@ -74,7 +75,7 @@ export default function LandingPage() {
         <h3 className="text-3xl font-bold text-blue-700 mb-10">Our Rooms</h3>
         <div className="grid md:grid-cols-2 gap-8">
           {[
-           
+
             { title: "Double Sharing", price: "PKR 10,000 / month", img: "/room-1.png" },
             { title: "Fourth Sharing", price: "PKR 6,000 / month", img: "/room-1.png" },
           ].map((room, i) => (
@@ -104,7 +105,7 @@ export default function LandingPage() {
         <h3 className="text-3xl font-bold text-blue-700 mb-10">Facilities We Offer</h3>
         <div className="grid md:grid-cols-3 gap-8">
           {[
-           
+
             { icon: "📶", title: "Free Wi-Fi", desc: "High-speed internet for study and entertainment." },
             { icon: "🛡️", title: "24/7 Security", desc: "CCTV monitored secure premises." },
             { icon: "🚿", title: "Hot Water", desc: "Hot & cold water supply all day." },
